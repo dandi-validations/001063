@@ -1,0 +1,546 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:42:28+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:42:28+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001063 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001063 --output ./derivatives bash './code/run.sh' '.' '001063' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001063/draft/dandiset.yaml?versionId=ILNAODEjFDJEE_37XTz1UIUApcXG0atS'"...
+2026-12-13T04:42:28+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001063 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12318734159920924707/sub-12318734159920924707_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12318734159920924708/sub-12318734159920924708_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074104/sub-12355080459242074104_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12318734159920924704/sub-12318734159920924704_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12318734159920924705/sub-12318734159920924705_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074105/sub-12355080459242074105_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074104/sub-12355080459242074104_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074105/sub-12355080459242074105_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074106/sub-12355080459242074106_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074106/sub-12355080459242074106_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074107/sub-12355080459242074107_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074107/sub-12355080459242074107_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074108/sub-12355080459242074108_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934008/sub-13554216195738934008_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-12355080459242074108/sub-12355080459242074108_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934008/sub-13554216195738934008_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934009/sub-13554216195738934009_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934009/sub-13554216195738934009_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934010/sub-13554216195738934010_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934010/sub-13554216195738934010_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934011/sub-13554216195738934011_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934011/sub-13554216195738934011_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934012/sub-13554216195738934012_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13943393678744678360/sub-13943393678744678360_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13554216195738934012/sub-13554216195738934012_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13943393678744678361/sub-13943393678744678361_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13943393678744678363/sub-13943393678744678363_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-13943393678744678364/sub-13943393678744678364_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-16858754531108060616/sub-16858754531108060616_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-16858754531108060617/sub-16858754531108060617_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-16858754531108060618/sub-16858754531108060618_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-16858754531108060619/sub-16858754531108060619_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-18426145381231582657/sub-18426145381231582657_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-18426145381231582658/sub-18426145381231582658_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-18426145381231582659/sub-18426145381231582659_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-18426145381231582660/sub-18426145381231582660_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-1950818611313655264/sub-1950818611313655264_ses-20230303T122145.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-1950818611313655265/sub-1950818611313655265_ses-20230303T122145.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-1950818611313655265/sub-1950818611313655265_ses-20230303T125224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-1950818611313655267/sub-1950818611313655267_ses-20230303T122145.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-1950818611313655267/sub-1950818611313655267_ses-20230303T125224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-1950818611313655268/sub-1950818611313655268_ses-20230303T125224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2107473211285938945/sub-2107473211285938945_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2107473211285938946/sub-2107473211285938946_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2107473211285938947/sub-2107473211285938947_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2107473211285938948/sub-2107473211285938948_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2435717344540924016/sub-2435717344540924016_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2435717344540924017/sub-2435717344540924017_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2435717344540924018/sub-2435717344540924018_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2435717344540924019/sub-2435717344540924019_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2435717344540924020/sub-2435717344540924020_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785688/sub-2730105421769785688_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785689/sub-2730105421769785689_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785690/sub-2730105421769785690_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785688/sub-2730105421769785688_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785689/sub-2730105421769785689_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785691/sub-2730105421769785691_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785691/sub-2730105421769785691_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785692/sub-2730105421769785692_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-2730105421769785692/sub-2730105421769785692_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898408/sub-3301316517292898408_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898409/sub-3301316517292898409_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898408/sub-3301316517292898408_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898409/sub-3301316517292898409_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898410/sub-3301316517292898410_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898410/sub-3301316517292898410_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898411/sub-3301316517292898411_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898411/sub-3301316517292898411_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898412/sub-3301316517292898412_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3348365393530261928/sub-3348365393530261928_ses-20230303T123017.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3301316517292898412/sub-3301316517292898412_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3348365393530261928/sub-3348365393530261928_ses-20230303T130119.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3348365393530261929/sub-3348365393530261929_ses-20230303T123017.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3348365393530261932/sub-3348365393530261932_ses-20230303T123017.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3348365393530261929/sub-3348365393530261929_ses-20230303T130119.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-3348365393530261932/sub-3348365393530261932_ses-20230303T130119.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519792/sub-4770077565933519792_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519792/sub-4770077565933519792_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519793/sub-4770077565933519793_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519793/sub-4770077565933519793_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519794/sub-4770077565933519794_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519794/sub-4770077565933519794_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519795/sub-4770077565933519795_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519795/sub-4770077565933519795_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519796/sub-4770077565933519796_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-4770077565933519796/sub-4770077565933519796_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-5890366221766594112/sub-5890366221766594112_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-5890366221766594113/sub-5890366221766594113_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-5890366221766594114/sub-5890366221766594114_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-5890366221766594116/sub-5890366221766594116_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198232/sub-6963762826763198232_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198232/sub-6963762826763198232_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198233/sub-6963762826763198233_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198233/sub-6963762826763198233_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198234/sub-6963762826763198234_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198234/sub-6963762826763198234_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198235/sub-6963762826763198235_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198235/sub-6963762826763198235_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-8460566421484262122/sub-8460566421484262122_ses-20230303T144336.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-6963762826763198236/sub-6963762826763198236_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-8460566421484262123/sub-8460566421484262123_ses-20230303T144336.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-8460566421484262122/sub-8460566421484262122_ses-20230303T151546.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-8460566421484262123/sub-8460566421484262123_ses-20230303T151546.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-8460566421484262124/sub-8460566421484262124_ses-20230303T151546.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-8460566421484262124/sub-8460566421484262124_ses-20230303T144336.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-9803061604685450512/sub-9803061604685450512_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-9803061604685450514/sub-9803061604685450514_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-9803061604685450513/sub-9803061604685450513_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-2730105421769785688/sub-C-2730105421769785688_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-2730105421769785691/sub-C-2730105421769785691_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-9803061604685450515/sub-9803061604685450515_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-9803061604685450516/sub-9803061604685450516_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-2730105421769785689/sub-C-2730105421769785689_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-2730105421769785692/sub-C-2730105421769785692_ses-20221025T163957.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-3301316517292898408/sub-C-3301316517292898408_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-3301316517292898410/sub-C-3301316517292898410_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-3301316517292898409/sub-C-3301316517292898409_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-3301316517292898411/sub-C-3301316517292898411_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-3301316517292898412/sub-C-3301316517292898412_ses-20221025T165737.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-18426145381231582657/sub-C-T-CT-18426145381231582657_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-18426145381231582660/sub-C-T-CT-18426145381231582660_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-18426145381231582659/sub-C-T-CT-18426145381231582659_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-18426145381231582658/sub-C-T-CT-18426145381231582658_ses-20221108T160044.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-2107473211285938946/sub-C-T-CT-2107473211285938946_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-2107473211285938945/sub-C-T-CT-2107473211285938945_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-2107473211285938947/sub-C-T-CT-2107473211285938947_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-16858754531108060616/sub-C-XT-XCT-16858754531108060616_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-T-CT-2107473211285938948/sub-C-T-CT-2107473211285938948_ses-20221108T161335.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-16858754531108060619/sub-C-XT-XCT-16858754531108060619_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-16858754531108060617/sub-C-XT-XCT-16858754531108060617_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-16858754531108060618/sub-C-XT-XCT-16858754531108060618_ses-20221026T170734.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-9803061604685450512/sub-C-XT-XCT-9803061604685450512_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-9803061604685450513/sub-C-XT-XCT-9803061604685450513_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-9803061604685450514/sub-C-XT-XCT-9803061604685450514_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-9803061604685450515/sub-C-XT-XCT-9803061604685450515_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-C-XT-XCT-9803061604685450516/sub-C-XT-XCT-9803061604685450516_ses-20221019T152934.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-13943393678744678360/sub-CX-13943393678744678360_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-13943393678744678361/sub-CX-13943393678744678361_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-5890366221766594112/sub-CX-5890366221766594112_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-13943393678744678363/sub-CX-13943393678744678363_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-13943393678744678364/sub-CX-13943393678744678364_ses-20221101T153822.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-5890366221766594113/sub-CX-5890366221766594113_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-5890366221766594114/sub-CX-5890366221766594114_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-2730105421769785688/sub-T-2730105421769785688_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-CX-5890366221766594116/sub-CX-5890366221766594116_ses-20221101T161925.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-2730105421769785689/sub-T-2730105421769785689_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-2730105421769785690/sub-T-2730105421769785690_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-2730105421769785691/sub-T-2730105421769785691_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-2730105421769785692/sub-T-2730105421769785692_ses-20221025T170809.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-3301316517292898408/sub-T-3301316517292898408_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-3301316517292898409/sub-T-3301316517292898409_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-3301316517292898410/sub-T-3301316517292898410_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-3301316517292898411/sub-T-3301316517292898411_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-3301316517292898412/sub-T-3301316517292898412_ses-20221025T162349.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-12318734159920924704/sub-T-XC-XCT-12318734159920924704_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-12318734159920924705/sub-T-XC-XCT-12318734159920924705_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-12318734159920924708/sub-T-XC-XCT-12318734159920924708_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-12318734159920924707/sub-T-XC-XCT-12318734159920924707_ses-20221108T171654.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-2435717344540924016/sub-T-XC-XCT-2435717344540924016_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-2435717344540924017/sub-T-XC-XCT-2435717344540924017_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-2435717344540924018/sub-T-XC-XCT-2435717344540924018_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-2435717344540924019/sub-T-XC-XCT-2435717344540924019_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-T-XC-XCT-2435717344540924020/sub-T-XC-XCT-2435717344540924020_ses-20221108T170538.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-13554216195738934008/sub-TC-13554216195738934008_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-13554216195738934009/sub-TC-13554216195738934009_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-13554216195738934011/sub-TC-13554216195738934011_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-13554216195738934010/sub-TC-13554216195738934010_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-13554216195738934012/sub-TC-13554216195738934012_ses-20230303T151614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-8460566421484262122/sub-TC-8460566421484262122_ses-20230303T144336.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-8460566421484262123/sub-TC-8460566421484262123_ses-20230303T144336.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TC-8460566421484262124/sub-TC-8460566421484262124_ses-20230303T144336.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-12355080459242074104/sub-TX-12355080459242074104_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-12355080459242074105/sub-TX-12355080459242074105_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-12355080459242074106/sub-TX-12355080459242074106_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-12355080459242074107/sub-TX-12355080459242074107_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-12355080459242074108/sub-TX-12355080459242074108_ses-20221101T171518.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-6963762826763198233/sub-TX-6963762826763198233_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-6963762826763198232/sub-TX-6963762826763198232_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-6963762826763198234/sub-TX-6963762826763198234_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-6963762826763198236/sub-TX-6963762826763198236_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-TX-6963762826763198235/sub-TX-6963762826763198235_ses-20221101T164454.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-13554216195738934008/sub-XC-XT-CT-13554216195738934008_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-13554216195738934009/sub-XC-XT-CT-13554216195738934009_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-13554216195738934010/sub-XC-XT-CT-13554216195738934010_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-13554216195738934011/sub-XC-XT-CT-13554216195738934011_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-13554216195738934012/sub-XC-XT-CT-13554216195738934012_ses-20230303T144733.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-8460566421484262122/sub-XC-XT-CT-8460566421484262122_ses-20230303T151546.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-8460566421484262123/sub-XC-XT-CT-8460566421484262123_ses-20230303T151546.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XC-XT-CT-8460566421484262124/sub-XC-XT-CT-8460566421484262124_ses-20230303T151546.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-12355080459242074104/sub-XTC-12355080459242074104_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-12355080459242074105/sub-XTC-12355080459242074105_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-12355080459242074106/sub-XTC-12355080459242074106_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-12355080459242074107/sub-XTC-12355080459242074107_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-12355080459242074108/sub-XTC-12355080459242074108_ses-20221101T164825.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-6963762826763198232/sub-XTC-6963762826763198232_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-6963762826763198233/sub-XTC-6963762826763198233_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-6963762826763198234/sub-XTC-6963762826763198234_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-XTC-6963762826763198235/sub-XTC-6963762826763198235_ses-20221101T171440.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-1950818611313655265/sub-nosymm-1-1950818611313655265_ses-20230303T122145.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-1950818611313655264/sub-nosymm-1-1950818611313655264_ses-20230303T122145.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-1950818611313655267/sub-nosymm-1-1950818611313655267_ses-20230303T122145.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-3348365393530261928/sub-nosymm-1-3348365393530261928_ses-20230303T130119.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-3348365393530261929/sub-nosymm-1-3348365393530261929_ses-20230303T130119.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-4770077565933519792/sub-nosymm-1-4770077565933519792_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-3348365393530261932/sub-nosymm-1-3348365393530261932_ses-20230303T130119.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-4770077565933519793/sub-nosymm-1-4770077565933519793_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-4770077565933519794/sub-nosymm-1-4770077565933519794_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-4770077565933519795/sub-nosymm-1-4770077565933519795_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-1-4770077565933519796/sub-nosymm-1-4770077565933519796_ses-20240426T143621.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-1950818611313655265/sub-nosymm-2-1950818611313655265_ses-20230303T125224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-1950818611313655267/sub-nosymm-2-1950818611313655267_ses-20230303T125224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-1950818611313655268/sub-nosymm-2-1950818611313655268_ses-20230303T125224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-3348365393530261928/sub-nosymm-2-3348365393530261928_ses-20230303T123017.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-3348365393530261929/sub-nosymm-2-3348365393530261929_ses-20230303T123017.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-3348365393530261932/sub-nosymm-2-3348365393530261932_ses-20230303T123017.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-4770077565933519792/sub-nosymm-2-4770077565933519792_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-4770077565933519793/sub-nosymm-2-4770077565933519793_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-4770077565933519794/sub-nosymm-2-4770077565933519794_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-4770077565933519795/sub-nosymm-2-4770077565933519795_ses-20240426T151526.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001063/sub-nosymm-2-4770077565933519796/sub-nosymm-2-4770077565933519796_ses-20240426T151526.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 220)
+Registered 220 of 220 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001063 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:42:37,617 [    INFO] Validating 220 files
+2026-12-13 04:42:49,633 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:49,908 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:50,163 [    INFO] [1/220] sub-12318734159920924704/sub-12318734159920924704_ses-20221108T171654.nwb: OK
+2026-12-13 04:42:50,253 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:50,520 [    INFO] [2/220] sub-6963762826763198236/sub-6963762826763198236_ses-20221101T164454.nwb: OK
+2026-12-13 04:42:50,675 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:50,865 [    INFO] [3/220] sub-9803061604685450513/sub-9803061604685450513_ses-20221019T152934.nwb: OK
+2026-12-13 04:42:51,166 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:51,186 [    INFO] [4/220] sub-C-2730105421769785692/sub-C-2730105421769785692_ses-20221025T163957.nwb: OK
+2026-12-13 04:42:51,349 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:51,633 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:51,639 [    INFO] [5/220] sub-T-2730105421769785690/sub-T-2730105421769785690_ses-20221025T170809.nwb: OK
+2026-12-13 04:42:51,709 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:51,895 [    INFO] [6/220] sub-8460566421484262124/sub-8460566421484262124_ses-20230303T151546.nwb: OK
+2026-12-13 04:42:51,965 [    INFO] [7/220] sub-18426145381231582658/sub-18426145381231582658_ses-20221108T160044.nwb: OK
+2026-12-13 04:42:52,158 [    INFO] [8/220] sub-XC-XT-CT-8460566421484262122/sub-XC-XT-CT-8460566421484262122_ses-20230303T151546.nwb: OK
+2026-12-13 04:42:52,286 [    INFO] [9/220] sub-8460566421484262124/sub-8460566421484262124_ses-20230303T144336.nwb: OK
+2026-12-13 04:42:52,349 [    INFO] [10/220] sub-C-XT-XCT-16858754531108060617/sub-C-XT-XCT-16858754531108060617_ses-20221026T170734.nwb: OK
+2026-12-13 04:42:52,579 [    INFO] [11/220] sub-XTC-12355080459242074108/sub-XTC-12355080459242074108_ses-20221101T164825.nwb: OK
+2026-12-13 04:42:53,020 [    INFO] [12/220] sub-9803061604685450515/sub-9803061604685450515_ses-20221019T152934.nwb: OK
+2026-12-13 04:42:53,552 [    INFO] [13/220] sub-nosymm-1-1950818611313655264/sub-nosymm-1-1950818611313655264_ses-20230303T122145.nwb: OK
+2026-12-13 04:42:53,653 [    INFO] [14/220] sub-2730105421769785692/sub-2730105421769785692_ses-20221025T163957.nwb: OK
+2026-12-13 04:42:53,999 [    INFO] [15/220] sub-2730105421769785692/sub-2730105421769785692_ses-20221025T170809.nwb: OK
+2026-12-13 04:42:54,290 [    INFO] [16/220] sub-16858754531108060617/sub-16858754531108060617_ses-20221026T170734.nwb: OK
+2026-12-13 04:42:54,399 [    INFO] [17/220] sub-XC-XT-CT-13554216195738934012/sub-XC-XT-CT-13554216195738934012_ses-20230303T144733.nwb: OK
+2026-12-13 04:42:54,521 [    INFO] [18/220] sub-C-3301316517292898409/sub-C-3301316517292898409_ses-20221025T165737.nwb: OK
+2026-12-13 04:42:54,832 [    INFO] [19/220] sub-C-XT-XCT-9803061604685450512/sub-C-XT-XCT-9803061604685450512_ses-20221019T152934.nwb: OK
+2026-12-13 04:42:54,885 [    INFO] [20/220] sub-TX-12355080459242074105/sub-TX-12355080459242074105_ses-20221101T171518.nwb: OK
+2026-12-13 04:42:55,461 [    INFO] [21/220] sub-XC-XT-CT-13554216195738934011/sub-XC-XT-CT-13554216195738934011_ses-20230303T144733.nwb: OK
+2026-12-13 04:42:55,648 [    INFO] [22/220] sub-3301316517292898408/sub-3301316517292898408_ses-20221025T165737.nwb: OK
+2026-12-13 04:42:55,988 [    INFO] [23/220] sub-3301316517292898408/sub-3301316517292898408_ses-20221025T162349.nwb: OK
+2026-12-13 04:42:56,228 [    INFO] [24/220] sub-T-2730105421769785689/sub-T-2730105421769785689_ses-20221025T170809.nwb: OK
+2026-12-13 04:42:56,323 [    INFO] [25/220] sub-5890366221766594113/sub-5890366221766594113_ses-20221101T161925.nwb: OK
+2026-12-13 04:42:56,519 [    INFO] [26/220] sub-nosymm-2-3348365393530261929/sub-nosymm-2-3348365393530261929_ses-20230303T123017.nwb: OK
+2026-12-13 04:42:56,744 [    INFO] [27/220] sub-T-XC-XCT-12318734159920924705/sub-T-XC-XCT-12318734159920924705_ses-20221108T171654.nwb: OK
+2026-12-13 04:42:56,972 [    INFO] [28/220] sub-T-3301316517292898408/sub-T-3301316517292898408_ses-20221025T162349.nwb: OK
+2026-12-13 04:42:57,373 [    INFO] [29/220] sub-2730105421769785689/sub-2730105421769785689_ses-20221025T170809.nwb: OK
+2026-12-13 04:42:57,561 [    INFO] [30/220] sub-2730105421769785689/sub-2730105421769785689_ses-20221025T163957.nwb: OK
+2026-12-13 04:42:57,854 [    INFO] [31/220] sub-nosymm-1-3348365393530261932/sub-nosymm-1-3348365393530261932_ses-20230303T130119.nwb: OK
+2026-12-13 04:42:58,131 [    INFO] [32/220] sub-12318734159920924705/sub-12318734159920924705_ses-20221108T171654.nwb: OK
+2026-12-13 04:42:58,335 [    INFO] [33/220] sub-CX-5890366221766594114/sub-CX-5890366221766594114_ses-20221101T161925.nwb: OK
+2026-12-13 04:42:58,351 [    INFO] [34/220] sub-T-2730105421769785692/sub-T-2730105421769785692_ses-20221025T170809.nwb: OK
+2026-12-13 04:42:58,671 [    INFO] [35/220] sub-XTC-12355080459242074104/sub-XTC-12355080459242074104_ses-20221101T164825.nwb: OK
+2026-12-13 04:42:59,065 [    INFO] [36/220] sub-9803061604685450514/sub-9803061604685450514_ses-20221019T152934.nwb: OK
+2026-12-13 04:42:59,377 [    INFO] [37/220] sub-1950818611313655265/sub-1950818611313655265_ses-20230303T125224.nwb: OK
+2026-12-13 04:42:59,519 [    INFO] [38/220] sub-1950818611313655265/sub-1950818611313655265_ses-20230303T122145.nwb: OK
+2026-12-13 04:42:59,684 [    INFO] [39/220] sub-9803061604685450512/sub-9803061604685450512_ses-20221019T152934.nwb: OK
+2026-12-13 04:42:59,896 [    INFO] [40/220] sub-4770077565933519792/sub-4770077565933519792_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:00,254 [    INFO] [41/220] sub-4770077565933519792/sub-4770077565933519792_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:00,413 [    INFO] [42/220] sub-12355080459242074106/sub-12355080459242074106_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:00,640 [    INFO] [43/220] sub-12355080459242074106/sub-12355080459242074106_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:00,956 [    INFO] [44/220] sub-C-3301316517292898412/sub-C-3301316517292898412_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:01,252 [    INFO] [45/220] sub-C-T-CT-2107473211285938947/sub-C-T-CT-2107473211285938947_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:01,613 [    INFO] [46/220] sub-2730105421769785691/sub-2730105421769785691_ses-20221025T163957.nwb: OK
+2026-12-13 04:43:01,765 [    INFO] [47/220] sub-2730105421769785691/sub-2730105421769785691_ses-20221025T170809.nwb: OK
+2026-12-13 04:43:01,944 [    INFO] [48/220] sub-nosymm-2-1950818611313655267/sub-nosymm-2-1950818611313655267_ses-20230303T125224.nwb: OK
+2026-12-13 04:43:02,215 [    INFO] [49/220] sub-C-T-CT-2107473211285938945/sub-C-T-CT-2107473211285938945_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:02,337 [    INFO] [50/220] sub-13554216195738934009/sub-13554216195738934009_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:02,584 [    INFO] [51/220] sub-13554216195738934009/sub-13554216195738934009_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:02,851 [    INFO] [52/220] sub-TX-6963762826763198235/sub-TX-6963762826763198235_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:03,101 [    INFO] [53/220] sub-C-3301316517292898411/sub-C-3301316517292898411_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:03,504 [    INFO] [54/220] sub-18426145381231582657/sub-18426145381231582657_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:03,839 [    INFO] [55/220] sub-13943393678744678363/sub-13943393678744678363_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:03,993 [    INFO] [56/220] sub-nosymm-1-4770077565933519796/sub-nosymm-1-4770077565933519796_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:04,161 [    INFO] [57/220] sub-T-XC-XCT-2435717344540924020/sub-T-XC-XCT-2435717344540924020_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:04,510 [    INFO] [58/220] sub-XTC-6963762826763198234/sub-XTC-6963762826763198234_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:04,605 [    INFO] [59/220] sub-C-T-CT-2107473211285938948/sub-C-T-CT-2107473211285938948_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:04,946 [    INFO] [60/220] sub-T-XC-XCT-2435717344540924018/sub-T-XC-XCT-2435717344540924018_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:05,173 [    INFO] [61/220] sub-T-XC-XCT-2435717344540924016/sub-T-XC-XCT-2435717344540924016_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:05,385 [    INFO] [62/220] sub-12355080459242074104/sub-12355080459242074104_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:05,692 [    INFO] [63/220] sub-12355080459242074104/sub-12355080459242074104_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:05,952 [    INFO] [64/220] sub-13554216195738934008/sub-13554216195738934008_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:06,266 [    INFO] [65/220] sub-13554216195738934008/sub-13554216195738934008_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:06,485 [    INFO] [66/220] sub-XTC-12355080459242074105/sub-XTC-12355080459242074105_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:06,729 [    INFO] [67/220] sub-T-3301316517292898412/sub-T-3301316517292898412_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:06,889 [    INFO] [68/220] sub-XC-XT-CT-13554216195738934010/sub-XC-XT-CT-13554216195738934010_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:07,305 [    INFO] [69/220] sub-T-XC-XCT-12318734159920924707/sub-T-XC-XCT-12318734159920924707_ses-20221108T171654.nwb: OK
+2026-12-13 04:43:07,326 [    INFO] [70/220] sub-2435717344540924020/sub-2435717344540924020_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:07,776 [    INFO] [71/220] sub-TC-13554216195738934011/sub-TC-13554216195738934011_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:07,837 [    INFO] [72/220] sub-TX-12355080459242074108/sub-TX-12355080459242074108_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:08,247 [    INFO] [73/220] sub-CX-13943393678744678364/sub-CX-13943393678744678364_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:08,344 [    INFO] [74/220] sub-5890366221766594116/sub-5890366221766594116_ses-20221101T161925.nwb: OK
+2026-12-13 04:43:08,559 [    INFO] [75/220] sub-XC-XT-CT-8460566421484262124/sub-XC-XT-CT-8460566421484262124_ses-20230303T151546.nwb: OK
+2026-12-13 04:43:08,760 [    INFO] [76/220] sub-12318734159920924707/sub-12318734159920924707_ses-20221108T171654.nwb: OK
+2026-12-13 04:43:09,104 [    INFO] [77/220] sub-nosymm-2-4770077565933519792/sub-nosymm-2-4770077565933519792_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:09,449 [    INFO] [78/220] sub-T-3301316517292898409/sub-T-3301316517292898409_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:09,815 [    INFO] [79/220] sub-C-XT-XCT-9803061604685450514/sub-C-XT-XCT-9803061604685450514_ses-20221019T152934.nwb: OK
+2026-12-13 04:43:10,004 [    INFO] [80/220] sub-4770077565933519796/sub-4770077565933519796_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:10,204 [    INFO] [81/220] sub-4770077565933519796/sub-4770077565933519796_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:10,220 [    INFO] [82/220] sub-2435717344540924016/sub-2435717344540924016_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:10,710 [    INFO] [83/220] sub-3301316517292898409/sub-3301316517292898409_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:10,721 [    INFO] [84/220] sub-XTC-6963762826763198232/sub-XTC-6963762826763198232_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:11,013 [    INFO] [85/220] sub-3301316517292898409/sub-3301316517292898409_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:11,397 [    INFO] [86/220] sub-nosymm-2-1950818611313655268/sub-nosymm-2-1950818611313655268_ses-20230303T125224.nwb: OK
+2026-12-13 04:43:11,826 [    INFO] [87/220] sub-13943393678744678360/sub-13943393678744678360_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:11,840 [    INFO] [88/220] sub-XC-XT-CT-13554216195738934008/sub-XC-XT-CT-13554216195738934008_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:12,169 [    INFO] [89/220] sub-TC-13554216195738934012/sub-TC-13554216195738934012_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:12,185 [    INFO] [90/220] sub-2107473211285938948/sub-2107473211285938948_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:12,541 [    INFO] [91/220] sub-6963762826763198233/sub-6963762826763198233_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:12,863 [    INFO] [92/220] sub-6963762826763198233/sub-6963762826763198233_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:13,019 [    INFO] [93/220] sub-T-XC-XCT-12318734159920924708/sub-T-XC-XCT-12318734159920924708_ses-20221108T171654.nwb: OK
+2026-12-13 04:43:13,362 [    INFO] [94/220] sub-2730105421769785688/sub-2730105421769785688_ses-20221025T170809.nwb: OK
+2026-12-13 04:43:13,683 [    INFO] [95/220] sub-2730105421769785688/sub-2730105421769785688_ses-20221025T163957.nwb: OK
+2026-12-13 04:43:13,808 [    INFO] [96/220] sub-nosymm-2-1950818611313655265/sub-nosymm-2-1950818611313655265_ses-20230303T125224.nwb: OK
+2026-12-13 04:43:14,162 [    INFO] [97/220] sub-4770077565933519793/sub-4770077565933519793_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:14,420 [    INFO] [98/220] sub-4770077565933519793/sub-4770077565933519793_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:14,454 [    INFO] [99/220] sub-XC-XT-CT-13554216195738934009/sub-XC-XT-CT-13554216195738934009_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:14,699 [    INFO] [100/220] sub-C-3301316517292898408/sub-C-3301316517292898408_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:14,970 [    INFO] [101/220] sub-nosymm-2-4770077565933519795/sub-nosymm-2-4770077565933519795_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:15,203 [    INFO] [102/220] sub-TC-13554216195738934009/sub-TC-13554216195738934009_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:15,566 [    INFO] [103/220] sub-nosymm-2-4770077565933519793/sub-nosymm-2-4770077565933519793_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:15,704 [    INFO] [104/220] sub-T-XC-XCT-12318734159920924704/sub-T-XC-XCT-12318734159920924704_ses-20221108T171654.nwb: OK
+2026-12-13 04:43:16,103 [    INFO] [105/220] sub-T-XC-XCT-2435717344540924017/sub-T-XC-XCT-2435717344540924017_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:16,431 [    INFO] [106/220] sub-XTC-6963762826763198233/sub-XTC-6963762826763198233_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:16,584 [    INFO] [107/220] sub-3301316517292898411/sub-3301316517292898411_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:16,761 [    INFO] [108/220] sub-3301316517292898411/sub-3301316517292898411_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:16,979 [    INFO] [109/220] sub-12355080459242074108/sub-12355080459242074108_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:17,027 [    INFO] [110/220] sub-12355080459242074108/sub-12355080459242074108_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:17,508 [    INFO] [111/220] sub-CX-5890366221766594116/sub-CX-5890366221766594116_ses-20221101T161925.nwb: OK
+2026-12-13 04:43:17,742 [    INFO] [112/220] sub-TC-8460566421484262124/sub-TC-8460566421484262124_ses-20230303T144336.nwb: OK
+2026-12-13 04:43:17,950 [    INFO] [113/220] sub-8460566421484262122/sub-8460566421484262122_ses-20230303T151546.nwb: OK
+2026-12-13 04:43:18,300 [    INFO] [114/220] sub-8460566421484262122/sub-8460566421484262122_ses-20230303T144336.nwb: OK
+2026-12-13 04:43:18,674 [    INFO] [115/220] sub-C-XT-XCT-16858754531108060619/sub-C-XT-XCT-16858754531108060619_ses-20221026T170734.nwb: OK
+2026-12-13 04:43:18,824 [    INFO] [116/220] sub-13554216195738934012/sub-13554216195738934012_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:18,895 [    INFO] [117/220] sub-13554216195738934012/sub-13554216195738934012_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:19,207 [    INFO] [118/220] sub-TX-6963762826763198232/sub-TX-6963762826763198232_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:19,367 [    INFO] [119/220] sub-4770077565933519795/sub-4770077565933519795_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:19,485 [    INFO] [120/220] sub-4770077565933519795/sub-4770077565933519795_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:19,790 [    INFO] [121/220] sub-6963762826763198235/sub-6963762826763198235_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:20,170 [    INFO] [122/220] sub-6963762826763198235/sub-6963762826763198235_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:20,614 [    INFO] [123/220] sub-TX-6963762826763198233/sub-TX-6963762826763198233_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:20,743 [    INFO] [124/220] sub-3301316517292898410/sub-3301316517292898410_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:21,012 [    INFO] [125/220] sub-3301316517292898410/sub-3301316517292898410_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:21,039 [    INFO] [126/220] sub-2107473211285938947/sub-2107473211285938947_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:21,260 [    INFO] [127/220] sub-2107473211285938945/sub-2107473211285938945_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:21,538 [    INFO] [128/220] sub-nosymm-2-3348365393530261928/sub-nosymm-2-3348365393530261928_ses-20230303T123017.nwb: OK
+2026-12-13 04:43:21,820 [    INFO] [129/220] sub-5890366221766594112/sub-5890366221766594112_ses-20221101T161925.nwb: OK
+2026-12-13 04:43:21,973 [    INFO] [130/220] sub-12318734159920924708/sub-12318734159920924708_ses-20221108T171654.nwb: OK
+2026-12-13 04:43:22,420 [    INFO] [131/220] sub-2435717344540924018/sub-2435717344540924018_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:22,631 [    INFO] [132/220] sub-TX-12355080459242074107/sub-TX-12355080459242074107_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:22,872 [    INFO] [133/220] sub-6963762826763198234/sub-6963762826763198234_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:22,957 [    INFO] [134/220] sub-6963762826763198234/sub-6963762826763198234_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:23,184 [    INFO] [135/220] sub-T-2730105421769785691/sub-T-2730105421769785691_ses-20221025T170809.nwb: OK
+2026-12-13 04:43:23,392 [    INFO] [136/220] sub-CX-13943393678744678361/sub-CX-13943393678744678361_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:23,651 [    INFO] [137/220] sub-1950818611313655267/sub-1950818611313655267_ses-20230303T122145.nwb: OK
+2026-12-13 04:43:23,840 [    INFO] [138/220] sub-1950818611313655267/sub-1950818611313655267_ses-20230303T125224.nwb: OK
+2026-12-13 04:43:24,358 [    INFO] [139/220] sub-3348365393530261932/sub-3348365393530261932_ses-20230303T123017.nwb: OK
+2026-12-13 04:43:24,530 [    INFO] [140/220] sub-3348365393530261932/sub-3348365393530261932_ses-20230303T130119.nwb: OK
+2026-12-13 04:43:24,761 [    INFO] [141/220] sub-nosymm-1-4770077565933519795/sub-nosymm-1-4770077565933519795_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:25,016 [    INFO] [142/220] sub-nosymm-1-4770077565933519794/sub-nosymm-1-4770077565933519794_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:25,241 [    INFO] [143/220] sub-T-3301316517292898410/sub-T-3301316517292898410_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:25,560 [    INFO] [144/220] sub-16858754531108060616/sub-16858754531108060616_ses-20221026T170734.nwb: OK
+2026-12-13 04:43:25,578 [    INFO] [145/220] sub-XTC-12355080459242074106/sub-XTC-12355080459242074106_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:25,793 [    INFO] [146/220] sub-TX-12355080459242074104/sub-TX-12355080459242074104_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:26,319 [    INFO] [147/220] sub-C-XT-XCT-9803061604685450513/sub-C-XT-XCT-9803061604685450513_ses-20221019T152934.nwb: OK
+2026-12-13 04:43:26,403 [    INFO] [148/220] sub-1950818611313655264/sub-1950818611313655264_ses-20230303T122145.nwb: OK
+2026-12-13 04:43:26,733 [    INFO] [149/220] sub-XTC-12355080459242074107/sub-XTC-12355080459242074107_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:26,972 [    INFO] [150/220] sub-T-XC-XCT-2435717344540924019/sub-T-XC-XCT-2435717344540924019_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:27,078 [    INFO] [151/220] sub-nosymm-1-3348365393530261929/sub-nosymm-1-3348365393530261929_ses-20230303T130119.nwb: OK
+2026-12-13 04:43:27,242 [    INFO] [152/220] sub-3348365393530261929/sub-3348365393530261929_ses-20230303T130119.nwb: OK
+2026-12-13 04:43:27,504 [    INFO] [153/220] sub-3348365393530261929/sub-3348365393530261929_ses-20230303T123017.nwb: OK
+2026-12-13 04:43:27,826 [    INFO] [154/220] sub-T-3301316517292898411/sub-T-3301316517292898411_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:28,247 [    INFO] [155/220] sub-3301316517292898412/sub-3301316517292898412_ses-20221025T162349.nwb: OK
+2026-12-13 04:43:28,318 [    INFO] [156/220] sub-3301316517292898412/sub-3301316517292898412_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:28,679 [    INFO] [157/220] sub-C-XT-XCT-16858754531108060616/sub-C-XT-XCT-16858754531108060616_ses-20221026T170734.nwb: OK
+2026-12-13 04:43:28,906 [    INFO] [158/220] sub-XC-XT-CT-8460566421484262123/sub-XC-XT-CT-8460566421484262123_ses-20230303T151546.nwb: OK
+2026-12-13 04:43:28,982 [    INFO] [159/220] sub-12355080459242074105/sub-12355080459242074105_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:29,190 [    INFO] [160/220] sub-12355080459242074105/sub-12355080459242074105_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:29,424 [    INFO] [161/220] sub-2107473211285938946/sub-2107473211285938946_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:29,706 [    INFO] [162/220] sub-TC-13554216195738934008/sub-TC-13554216195738934008_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:30,147 [    INFO] [163/220] sub-C-2730105421769785688/sub-C-2730105421769785688_ses-20221025T163957.nwb: OK
+2026-12-13 04:43:30,242 [    INFO] [164/220] sub-TX-12355080459242074106/sub-TX-12355080459242074106_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:30,521 [    INFO] [165/220] sub-C-3301316517292898410/sub-C-3301316517292898410_ses-20221025T165737.nwb: OK
+2026-12-13 04:43:30,742 [    INFO] [166/220] sub-C-XT-XCT-9803061604685450515/sub-C-XT-XCT-9803061604685450515_ses-20221019T152934.nwb: OK
+2026-12-13 04:43:30,868 [    INFO] [167/220] sub-6963762826763198232/sub-6963762826763198232_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:31,012 [    INFO] [168/220] sub-6963762826763198232/sub-6963762826763198232_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:31,403 [    INFO] [169/220] sub-nosymm-1-3348365393530261928/sub-nosymm-1-3348365393530261928_ses-20230303T130119.nwb: OK
+2026-12-13 04:43:31,544 [    INFO] [170/220] sub-XTC-6963762826763198235/sub-XTC-6963762826763198235_ses-20221101T171440.nwb: OK
+2026-12-13 04:43:32,002 [    INFO] [171/220] sub-nosymm-1-4770077565933519793/sub-nosymm-1-4770077565933519793_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:32,187 [    INFO] [172/220] sub-TX-6963762826763198236/sub-TX-6963762826763198236_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:32,524 [    INFO] [173/220] sub-C-XT-XCT-16858754531108060618/sub-C-XT-XCT-16858754531108060618_ses-20221026T170734.nwb: OK
+2026-12-13 04:43:32,645 [    INFO] [174/220] sub-1950818611313655268/sub-1950818611313655268_ses-20230303T125224.nwb: OK
+2026-12-13 04:43:32,949 [    INFO] [175/220] sub-16858754531108060619/sub-16858754531108060619_ses-20221026T170734.nwb: OK
+2026-12-13 04:43:33,195 [    INFO] [176/220] sub-TC-13554216195738934010/sub-TC-13554216195738934010_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:33,352 [    INFO] [177/220] sub-C-T-CT-18426145381231582659/sub-C-T-CT-18426145381231582659_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:33,683 [    INFO] [178/220] sub-nosymm-2-4770077565933519794/sub-nosymm-2-4770077565933519794_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:33,870 [    INFO] [179/220] sub-13943393678744678361/sub-13943393678744678361_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:34,125 [    INFO] [180/220] sub-2435717344540924017/sub-2435717344540924017_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:34,417 [    INFO] [181/220] sub-CX-5890366221766594113/sub-CX-5890366221766594113_ses-20221101T161925.nwb: OK
+2026-12-13 04:43:34,730 [    INFO] [182/220] sub-2435717344540924019/sub-2435717344540924019_ses-20221108T170538.nwb: OK
+2026-12-13 04:43:34,988 [    INFO] [183/220] sub-TC-8460566421484262123/sub-TC-8460566421484262123_ses-20230303T144336.nwb: OK
+2026-12-13 04:43:35,233 [    INFO] [184/220] sub-18426145381231582659/sub-18426145381231582659_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:35,362 [    INFO] [185/220] sub-CX-13943393678744678363/sub-CX-13943393678744678363_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:35,592 [    INFO] [186/220] sub-13554216195738934010/sub-13554216195738934010_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:35,754 [    INFO] [187/220] sub-13554216195738934010/sub-13554216195738934010_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:36,176 [    INFO] [188/220] sub-C-T-CT-2107473211285938946/sub-C-T-CT-2107473211285938946_ses-20221108T161335.nwb: OK
+2026-12-13 04:43:36,359 [    INFO] [189/220] sub-C-T-CT-18426145381231582657/sub-C-T-CT-18426145381231582657_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:36,701 [    INFO] [190/220] sub-C-2730105421769785691/sub-C-2730105421769785691_ses-20221025T163957.nwb: OK
+2026-12-13 04:43:36,785 [    INFO] [191/220] sub-13554216195738934011/sub-13554216195738934011_ses-20230303T151614.nwb: OK
+2026-12-13 04:43:37,104 [    INFO] [192/220] sub-13554216195738934011/sub-13554216195738934011_ses-20230303T144733.nwb: OK
+2026-12-13 04:43:37,301 [    INFO] [193/220] sub-C-T-CT-18426145381231582658/sub-C-T-CT-18426145381231582658_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:37,619 [    INFO] [194/220] sub-18426145381231582660/sub-18426145381231582660_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:37,797 [    INFO] [195/220] sub-T-2730105421769785688/sub-T-2730105421769785688_ses-20221025T170809.nwb: OK
+2026-12-13 04:43:38,115 [    INFO] [196/220] sub-4770077565933519794/sub-4770077565933519794_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:38,331 [    INFO] [197/220] sub-4770077565933519794/sub-4770077565933519794_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:38,731 [    INFO] [198/220] sub-2730105421769785690/sub-2730105421769785690_ses-20221025T170809.nwb: OK
+2026-12-13 04:43:38,751 [    INFO] [199/220] sub-9803061604685450516/sub-9803061604685450516_ses-20221019T152934.nwb: OK
+2026-12-13 04:43:39,016 [    INFO] [200/220] sub-5890366221766594114/sub-5890366221766594114_ses-20221101T161925.nwb: OK
+2026-12-13 04:43:39,224 [    INFO] [201/220] sub-TC-8460566421484262122/sub-TC-8460566421484262122_ses-20230303T144336.nwb: OK
+2026-12-13 04:43:39,470 [    INFO] [202/220] sub-CX-5890366221766594112/sub-CX-5890366221766594112_ses-20221101T161925.nwb: OK
+2026-12-13 04:43:39,790 [    INFO] [203/220] sub-3348365393530261928/sub-3348365393530261928_ses-20230303T130119.nwb: OK
+2026-12-13 04:43:40,040 [    INFO] [204/220] sub-3348365393530261928/sub-3348365393530261928_ses-20230303T123017.nwb: OK
+2026-12-13 04:43:40,424 [    INFO] [205/220] sub-C-2730105421769785689/sub-C-2730105421769785689_ses-20221025T163957.nwb: OK
+2026-12-13 04:43:40,859 [    INFO] [206/220] sub-nosymm-1-1950818611313655265/sub-nosymm-1-1950818611313655265_ses-20230303T122145.nwb: OK
+2026-12-13 04:43:40,916 [    INFO] [207/220] sub-12355080459242074107/sub-12355080459242074107_ses-20221101T171518.nwb: OK
+2026-12-13 04:43:41,438 [    INFO] [208/220] sub-12355080459242074107/sub-12355080459242074107_ses-20221101T164825.nwb: OK
+2026-12-13 04:43:41,513 [    INFO] [209/220] sub-CX-13943393678744678360/sub-CX-13943393678744678360_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:41,790 [    INFO] [210/220] sub-TX-6963762826763198234/sub-TX-6963762826763198234_ses-20221101T164454.nwb: OK
+2026-12-13 04:43:42,150 [    INFO] [211/220] sub-8460566421484262123/sub-8460566421484262123_ses-20230303T151546.nwb: OK
+2026-12-13 04:43:42,397 [    INFO] [212/220] sub-8460566421484262123/sub-8460566421484262123_ses-20230303T144336.nwb: OK
+2026-12-13 04:43:42,609 [    INFO] [213/220] sub-nosymm-1-1950818611313655267/sub-nosymm-1-1950818611313655267_ses-20230303T122145.nwb: OK
+2026-12-13 04:43:42,845 [    INFO] [214/220] sub-C-XT-XCT-9803061604685450516/sub-C-XT-XCT-9803061604685450516_ses-20221019T152934.nwb: OK
+2026-12-13 04:43:43,054 [    INFO] [215/220] sub-16858754531108060618/sub-16858754531108060618_ses-20221026T170734.nwb: OK
+2026-12-13 04:43:43,091 [    INFO] [216/220] sub-nosymm-1-4770077565933519792/sub-nosymm-1-4770077565933519792_ses-20240426T143621.nwb: OK
+2026-12-13 04:43:43,299 [    INFO] [217/220] sub-nosymm-2-3348365393530261932/sub-nosymm-2-3348365393530261932_ses-20230303T123017.nwb: OK
+2026-12-13 04:43:43,407 [    INFO] [218/220] sub-13943393678744678364/sub-13943393678744678364_ses-20221101T153822.nwb: OK
+2026-12-13 04:43:43,513 [    INFO] [219/220] sub-C-T-CT-18426145381231582660/sub-C-T-CT-18426145381231582660_ses-20221108T160044.nwb: OK
+2026-12-13 04:43:43,721 [    INFO] [220/220] sub-nosymm-2-4770077565933519796/sub-nosymm-2-4770077565933519796_ses-20240426T151526.nwb: OK
+2026-12-13 04:43:44,818 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 220
+By severity:
+  INFO: 220
+By validator:
+  dandi: 220
+By standard:
+  DANDI-LAYOUT: 220
+2026-12-13 04:43:44,819 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.42.34Z-4134.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 04:43:45,708 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.43.45Z-52726.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001063/001063/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001063/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:43:49+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001063 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001063 --output ./derivatives bash './code/run.sh' '.' '001063' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001063/draft/dandiset.yaml?versionId=ILNAODEjFDJEE_37XTz1UIUApcXG0atS'
+Log files location: ./logs/duct_
+Wall Clock Time: 80.284 sec
+Memory Peak Usage (RSS): 2.0 GB
+Memory Average Usage (RSS): 1.5 GB
+Virtual Memory Peak Usage (VSZ): 4.4 TB
+Virtual Memory Average Usage (VSZ): 967.0 GB
+Memory Peak Percentage: 10.80%
+Memory Average Percentage: 8.35%
+CPU Peak Usage: 494.40%
+Average CPU Usage: 240.96%
+
